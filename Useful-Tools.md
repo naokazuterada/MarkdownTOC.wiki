@@ -1,2 +1,5 @@
-- [Gyazo](https://gyazo.com/en): Screen capture in GIF animation. Use it for showing how the function works.
-- [pythex](https://pythex.org/): Python regex web simulator
+- **Screen capture in GIF animation**: Use it for showing how the function works.
+    - [Gyazo](https://gyazo.com/en)
+- **Python regex web simulator**
+    - [Online regex tester and debugger: PHP, PCRE, Python, Golang and JavaScript](https://regex101.com/)
+    - [pythex](https://pythex.org/)
